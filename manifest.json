@@ -1,0 +1,10 @@
+{
+	"id": "bidirectional-links",
+	"name": "Bidirectional Links",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "An Obsidian plugin that automatically maintains bidirectional links in Frontmatter (Properties) based on user-defined rules.",
+	"author": "Keito-8000",
+	"authorUrl": "https://github.com/Keito-8000/obsidian-bidirectional-links",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,19 @@
+# Obsidian-specific
+.obsidian/
+main.js
+styles.css
+!.obsidian/plugins/bidirectional-links/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
